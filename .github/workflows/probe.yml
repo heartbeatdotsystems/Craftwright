@@ -5,7 +5,7 @@ name: Probe Minecraft signatures
 on:
   workflow_dispatch:
   push:
-    branches-ignore: [main, probe-output]
+    branches-ignore: [main, probe-output, void]
     paths: ['scripts/probe-**', '.github/workflows/probe.yml', 'gradle.properties']
 
 permissions:
